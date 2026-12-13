@@ -12,6 +12,7 @@ body {
     color: var(--text-color);
     font-family: Arial, Helvetica, sans-serif;
     line-height: 1.6;
+    margin: 0;
 }
 
 h1 {
@@ -92,6 +93,12 @@ column by default for mobile screens, and only modify CSS.*/
     padding: 28px;
     border-radius: 12px;
     border: 1px solid #333333;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+#projects article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
 }
 
 #projects img {
@@ -201,4 +208,25 @@ body.light-mode footer {
 #theme-toggle:focus-visible {
     outline: 2px solid var(--pink-accent);
     outline-offset: 4px;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    scroll-margin-top: 20px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    #projects article {
+        transition: none;
+    }
+
+    #projects article:hover {
+        transform: none;
+    }
 }
