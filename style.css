@@ -230,3 +230,41 @@ section {
         transform: none;
     }
 }
+/* Responsive portfolio refinements */
+
+#projects article {
+    min-width: 0;
+    overflow-wrap: break-word;
+}
+
+#projects img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+@media (max-width: 599px) {
+    main {
+        padding: 15px;
+    }
+
+    #hero {
+        padding: 30px 10px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    #projects article {
+        padding: 20px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+}
